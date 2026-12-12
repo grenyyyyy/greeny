@@ -6,7 +6,7 @@ import CtaBand from '../components/CtaBand'
 
 
 import PageBanner from './PageBanner'
-import { PHOTOS } from './Photos'
+import { PHOTOS } from "./Photos";
 
 // Placeholder projects: change titles, types and photos to your real work
 const projects = [
