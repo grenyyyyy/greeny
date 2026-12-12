@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { Plus } from 'lucide-react'
-
-import CtaBand from '../components/CtaBand'
+import CtaBand from "./Ctaband";
 import PageBanner from './PageBanner'
 import { PHOTOS } from './Photos'
 

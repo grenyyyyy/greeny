@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ArrowUpRight } from 'lucide-react'
 
-import CtaBand from '../components/CtaBand'
+import CtaBand from "./Ctaband";
 
 
 import PageBanner from './PageBanner'
